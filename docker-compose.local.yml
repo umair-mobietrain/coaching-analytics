@@ -1,0 +1,16 @@
+services:
+  test_dw:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: coaching_analytics_dw
+      MYSQL_USER: user
+      MYSQL_PASSWORD: password
+    ports:
+      - "3300:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+
+
+volumes:
+  db_data:

@@ -1,0 +1,94 @@
+[0m00:16:16.941434 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 00:16:17.146851 | d2509b9f-9ee9-4324-866f-7af1dc92d3f0 ==============================
+[0m00:16:17.146851 [info ] [MainThread]: Running with dbt=1.11.7
+[0m00:16:17.150826 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\DELL\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init .', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:17:22.237293 [debug] [MainThread]: Starter project path: D:\Freelance\mobietrain\anaytics-project\.venv\Lib\site-packages\dbt\include\starter_project
+[0m00:17:22.316159 [info ] [MainThread]: 
+Your new dbt project "coaching_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:17:22.317695 [info ] [MainThread]: Setting up your profile.
+[0m00:17:26.058703 [info ] [MainThread]: Profile coaching_analytics written to C:\Users\DELL\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m00:17:26.060773 [debug] [MainThread]: Command `dbt init` succeeded at 00:17:26.060490 after 69.22 seconds
+[0m00:17:26.061430 [debug] [MainThread]: Flushing usage events
+[0m00:20:06.486798 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 00:20:06.710071 | 7791ec11-025e-4020-843f-25f758393de6 ==============================
+[0m00:20:06.710071 [info ] [MainThread]: Running with dbt=1.11.7
+[0m00:20:06.711832 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\DELL\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:20:06.759651 [info ] [MainThread]: dbt version: 1.11.7
+[0m00:20:06.761365 [info ] [MainThread]: python version: 3.13.7
+[0m00:20:06.762688 [info ] [MainThread]: python path: D:\Freelance\mobietrain\anaytics-project\.venv\Scripts\python.exe
+[0m00:20:06.764290 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m00:20:06.943666 [info ] [MainThread]: Using profiles dir at C:\Users\DELL\.dbt
+[0m00:20:06.944899 [info ] [MainThread]: Using profiles.yml file at C:\Users\DELL\.dbt\profiles.yml
+[0m00:20:06.945765 [info ] [MainThread]: Using dbt_project.yml file at D:\Freelance\mobietrain\coaching-analytics\dbt_project.yml
+[0m00:20:06.951701 [info ] [MainThread]: adapter type: duckdb
+[0m00:20:06.952658 [info ] [MainThread]: adapter version: 1.10.1
+[0m00:20:06.953498 [info ] [MainThread]: Configuration:
+[0m00:20:06.954155 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:20:06.954952 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:20:06.955883 [info ] [MainThread]: Required dependencies:
+[0m00:20:06.956799 [debug] [MainThread]: Executing "git --help"
+[0m00:20:07.020125 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:20:07.020699 [debug] [MainThread]: STDERR: "b''"
+[0m00:20:07.021147 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:20:07.022304 [info ] [MainThread]: Connection:
+[0m00:20:07.023238 [info ] [MainThread]:   database: dev
+[0m00:20:07.024244 [info ] [MainThread]:   schema: main
+[0m00:20:07.025301 [info ] [MainThread]:   path: dev.duckdb
+[0m00:20:07.026515 [info ] [MainThread]:   config_options: None
+[0m00:20:07.027365 [info ] [MainThread]:   extensions: None
+[0m00:20:07.028234 [info ] [MainThread]:   settings: {}
+[0m00:20:07.028956 [info ] [MainThread]:   external_root: .
+[0m00:20:07.030313 [info ] [MainThread]:   use_credential_provider: None
+[0m00:20:07.031108 [info ] [MainThread]:   attach: None
+[0m00:20:07.032046 [info ] [MainThread]:   filesystems: None
+[0m00:20:07.033034 [info ] [MainThread]:   remote: None
+[0m00:20:07.034020 [info ] [MainThread]:   plugins: None
+[0m00:20:07.035023 [info ] [MainThread]:   disable_transactions: False
+[0m00:20:07.036326 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m00:20:07.742001 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m00:20:18.286891 [debug] [MainThread]: Using duckdb connection "debug"
+[0m00:20:18.287768 [debug] [MainThread]: On debug: select 1 as id
+[0m00:20:18.288305 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:20:18.416774 [debug] [MainThread]: SQL status: OK in 0.128 seconds
+[0m00:20:18.418500 [debug] [MainThread]: On debug: Close
+[0m00:20:18.420281 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:20:18.421518 [info ] [MainThread]: [31m1 check failed:[0m
+[0m00:20:18.422919 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Freelance\mobietrain\coaching-analytics\dbt_project.yml> not found
+
+[0m00:20:18.424900 [debug] [MainThread]: Command `dbt debug` failed at 00:20:18.424640 after 12.06 seconds
+[0m00:20:18.425512 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:20:18.426015 [debug] [MainThread]: Flushing usage events
+[0m23:09:37.560346 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 23:09:37.681490 | d6729e7b-88a9-42c6-84a9-6954931f5115 ==============================
+[0m23:09:37.681490 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:09:37.682224 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\DELL\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt show --select store', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:09:37.682560 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Freelance\mobietrain\coaching-analytics\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:09:37.683252 [debug] [MainThread]: Command `dbt show` failed at 23:09:37.683118 after 0.21 seconds
+[0m23:09:37.683562 [debug] [MainThread]: Flushing usage events

@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: coaching_db
+    database: coaching_db
+    schema: coaching
+    tables:
+      - name: observation
+      - name: answer
+      - name: observation_content
+
+      - name: observation_category
+      - name: category
+
+      - name: store
+      - name: translation
+      - name: i18n

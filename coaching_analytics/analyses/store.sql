@@ -10,7 +10,7 @@ with store as (
 )
 
 select
- {{ dbt_utils.generate_surrogate_key(['store_id']) }} as store_key,
+ {{ dbt_utils.generate_surrogate_key(['store_id' , 'account_id']) }} as store_key,
     store_id,
     store_slug,
     account_id

@@ -1,4 +1,6 @@
 
+
+
 with store as (
     select
         distinct 

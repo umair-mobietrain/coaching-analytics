@@ -5,13 +5,14 @@ sources:
     database: coaching_db
     schema: coaching
     tables:
+      - name: account
       - name: observation
       - name: answer
       - name: observation_content
-
       - name: observation_category
       - name: category
-
       - name: store
       - name: translation
       - name: i18n
+      - name: question
+

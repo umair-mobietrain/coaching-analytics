@@ -32,9 +32,13 @@ clean-targets:         # directories to be removed by `dbt clean`
 models:
   coaching_analytics:
     # Config indicated by + and applies to all files under models/example/
-    example:
-      +materialized: view
+   
+    staging:
+      +materialized: table
+      +database: coaching_analytics_stg
+      +schema: coaching_analytics_stg
 
     dw:
       +materialized: table
+      +database: coaching_analytics_dw
       +schema: coaching_analytics_dw

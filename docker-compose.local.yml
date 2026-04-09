@@ -11,6 +11,14 @@ services:
     volumes:
       - db_data:/var/lib/mysql
 
+  ngrok:
+    image: ngrok/ngrok:latest
+    command: tcp test_dw:3306 --authtoken ${NGROK_AUTHTOKEN}
+    ports:
+      - "4040:4040"
+    depends_on:
+      - test_dw
+
 
 volumes:
   db_data:
